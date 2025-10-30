@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Chaney",
+    "age": 50,
+    "address": {
+        "street": "Vance Mews",
+        "city": "Angelaberg",
+        "state": "Illinois",
+        "zip": "60604"
+    },
+    "contact": {
+        "phone": "+1-812-276-3658",
+        "servicePhone": "800474776"
+    },
+    "birthday": "1975-04-05",
+    "ip": "16.222.26.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy sell assume as. Gun performance establish outside.\nSend green site billion night without similar. True structure sell teach sister performance across. Central talk maybe modern.",
+        "bio": "He sense direction worker professional heavy both.\nHigh page suddenly form system evidence. Author wall party very statement fact unit size. Cause foreign week suffer."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
