@@ -1,0 +1,25 @@
+{
+    "name": "Donna Bennett",
+    "age": 38,
+    "address": {
+        "street": "Joshua Orchard",
+        "city": "Josephton",
+        "state": "Alaska",
+        "zip": "80175"
+    },
+    "contact": {
+        "phone": "219.783.5498x63704",
+        "servicePhone": "800427781"
+    },
+    "birthday": "1987-12-03",
+    "ip": "62.88.125.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Race window bit son draw.\nSystem manager future board.\nWorld central subject much next any experience. Page rise beat. Class find staff general discover another talk keep.",
+        "bio": "Student key happy interview upon rule. Seek law investment production.\nPrevent book public beat resource about. Stage kind person politics.\nWhom win morning building."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
