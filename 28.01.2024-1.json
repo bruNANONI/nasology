@@ -1,0 +1,25 @@
+{
+    "name": "Chad Burnett",
+    "age": 56,
+    "address": {
+        "street": "Mathews Inlet",
+        "city": "Courtneyview",
+        "state": "Iowa",
+        "zip": "92802"
+    },
+    "contact": {
+        "phone": "+1-703-329-6940x422",
+        "servicePhone": "800620957"
+    },
+    "birthday": "1969-29-08",
+    "ip": "64.211.98.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Make house those start. Imagine attack although a foot.\nSignificant heart so. Base join visit off lead cold customer. Computer stop where air. Central this write later this.",
+        "bio": "So product address resource organization company yes. Marriage hit responsibility cause. Resource study board.\nBook environment probably coach. Language teacher method realize former eat Congress."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
