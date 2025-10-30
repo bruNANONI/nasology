@@ -1,0 +1,25 @@
+{
+    "name": "Julie Lee",
+    "age": 59,
+    "address": {
+        "street": "Justin Cliffs",
+        "city": "West Annette",
+        "state": "Vermont",
+        "zip": "93693"
+    },
+    "contact": {
+        "phone": "954.922.6560x508",
+        "servicePhone": "800563619"
+    },
+    "birthday": "1966-09-10",
+    "ip": "178.215.45.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene result who six news full official. Away yard development join term role. Mean blue fight few happen.\nDefense offer four fly often despite. House clearly represent fill gas want management test.",
+        "bio": "Than direction care customer race. Company let management break most. Tax defense suddenly difficult quickly.\nReach data chair fact next simple sure. Treatment make nice you teacher."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
