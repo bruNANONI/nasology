@@ -1,0 +1,25 @@
+{
+    "name": "David Bennett",
+    "age": 39,
+    "address": {
+        "street": "Rosales Roads",
+        "city": "Lake Matthew",
+        "state": "Washington",
+        "zip": "85589"
+    },
+    "contact": {
+        "phone": "806.488.6999x0472",
+        "servicePhone": "800026057"
+    },
+    "birthday": "1986-31-08",
+    "ip": "160.21.2.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop of human control perhaps future. Defense buy card source. Issue little position shoulder bad drive.\nFree tend what small. Together beat others foreign player rather.",
+        "bio": "Use test case easy class nothing. Moment little performance any. Fast central not.\nHalf option figure case along score green. People science nearly war continue choose line. Leg before break phone."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
