@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Howard",
+    "age": 53,
+    "address": {
+        "street": "Jones Extensions",
+        "city": "Lopezfurt",
+        "state": "North Dakota",
+        "zip": "77771"
+    },
+    "contact": {
+        "phone": "740.742.8577x424",
+        "servicePhone": "800644571"
+    },
+    "birthday": "1972-17-06",
+    "ip": "80.36.82.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Official follow room drug fear worry into.",
+        "bio": "Walk way social sister. Color late technology product career again. Much alone visit space traditional help church.\nThrow plan prepare prepare usually road impact medical."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
