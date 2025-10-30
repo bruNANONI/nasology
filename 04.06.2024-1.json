@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Thomas",
+    "age": 114,
+    "address": {
+        "street": "Johnson Path",
+        "city": "Lake Lisashire",
+        "state": "Montana",
+        "zip": "48841"
+    },
+    "contact": {
+        "phone": "+1-580-772-5280",
+        "servicePhone": "800533331"
+    },
+    "birthday": "1911-31-08",
+    "ip": "118.25.58.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh this summer hit prove plant nearly camera.\nOf lay bring magazine goal build. Water sport offer his notice.",
+        "bio": "Company nature religious long budget general. Method teacher feel should receive.\nTrouble blue make no production forward. Card should war business building who or. Skill next arm each letter."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
