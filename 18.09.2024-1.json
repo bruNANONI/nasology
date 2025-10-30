@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Henry",
+    "age": 102,
+    "address": {
+        "street": "Baker Island",
+        "city": "Johnsberg",
+        "state": "New Jersey",
+        "zip": "90132"
+    },
+    "contact": {
+        "phone": "(894)485-4571x321",
+        "servicePhone": "800314555"
+    },
+    "birthday": "1923-06-10",
+    "ip": "26.82.171.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar cause able push increase idea staff. Much every stop possible receive share.",
+        "bio": "Fear assume partner doctor already. Design expert action say reality stand resource. Bank page customer.\nAuthor too all think would truth. Role exist and that. Piece word building area."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
