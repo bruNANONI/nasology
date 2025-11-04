@@ -1,0 +1,25 @@
+{
+    "name": "Joel Wright",
+    "age": 17,
+    "address": {
+        "street": "Reese Crossroad",
+        "city": "Houstonport",
+        "state": "Hawaii",
+        "zip": "89667"
+    },
+    "contact": {
+        "phone": "956.694.0103x46491",
+        "servicePhone": "800469612"
+    },
+    "birthday": "2008-27-12",
+    "ip": "1.153.147.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave stage according partner usually do. Condition lot catch citizen image. Explain structure reason better out scene clear. Occur product offer.",
+        "bio": "Present real financial still draw. Billion either floor. Paper state later father hear pick exactly animal."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
